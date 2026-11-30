@@ -17,11 +17,11 @@
 <p>The app shows optional rewarded videos (for example extra moves or doubled coins), full-screen ads between levels and a banner during play. To show, measure and limit ads and to prevent fraud, Google may collect your device's advertising identifier (only if you allow tracking when iOS asks), IP address (used for approximate location), device and operating-system information, and ad interaction and diagnostic data. Where consent is required (for example the EEA and the UK), the app asks for your consent through Google's consent message first; you can change your choice in the game under Settings → Privacy Options. You can also turn tracking off in iOS Settings → Privacy &amp; Security → Tracking.</p>
 <h3>Gameplay analytics, crash reports and game settings (Google Firebase)</h3>
 <p>To find levels that are too hard and to fix crashes, the app uses Firebase Analytics and Firebase Crashlytics. They receive gameplay events (for example level started, won or failed, ads offered and watched), app and device information (app version, device model, iOS version, language, approximate country), a Firebase app-instance identifier and, if the app crashes, a crash report. Firebase Remote Config downloads game and ad settings. These do not include your name, contacts, photos or precise location. Analytics data is kept for up to 14 months. See <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
-<h3>In-app purchases (Apple, via RevenueCat)</h3>
-<p>Coin packs are sold through the App Store. Apple processes the payment; we never see your payment details. To confirm and restore purchases, the app sends a random app user ID, your purchase receipts and device information to RevenueCat, a purchase-management service. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
+<h3>In-app purchases (Apple App Store)</h3>
+<p>Coin packs are sold through the App Store using Apple's StoreKit. Apple processes the payment; we never see your payment details. Purchases are verified on your device and the coins are saved on your device.</p>
 
 <h2>Android version</h2>
-<p>The Android app uses Google AdMob as described above (advertising ID on Android), and purchases through Google Play with RevenueCat as described above. In addition it uses:</p>
+<p>The Android app uses Google AdMob and Google Firebase as described above (advertising ID on Android). Coin packs are sold through Google Play; to confirm and restore them the app sends a random app user ID, purchase receipts and device information to RevenueCat, a purchase-management service (see <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>). In addition it uses:</p>
 <ul>
 <li><strong>Google Firebase</strong> — Analytics and Crashlytics (gameplay events such as levels started, won or failed, ads offered and watched, app and device information, an app-instance identifier and crash reports), Remote Config (game and ad settings), Authentication (an anonymous account ID), Cloud Firestore (cloud save and profile, when enabled) and Cloud Messaging (notifications, when enabled). See <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</li>
 <li><strong>PostHog</strong> — anonymous gameplay events, a random install identifier, app version and basic device information.</li>
@@ -30,7 +30,7 @@
 </ul>
 
 <h2>How information is used and shared</h2>
-<p>Information is used to show and measure ads, grant rewards and purchases, keep the game working, fix problems and prevent misuse. We do not sell personal information. Data handled by Google, RevenueCat, PostHog or Meta is processed under their own policies and may be processed outside your country. Data sent over the network is encrypted in transit.</p>
+<p>Information is used to show and measure ads, grant rewards and purchases, keep the game working, fix problems and prevent misuse. We do not sell personal information. Data handled by Google, Apple, RevenueCat, PostHog or Meta is processed under their own policies and may be processed outside your country. Data sent over the network is encrypted in transit.</p>
 
 <h2>Retention and your choices</h2>
 <p>Game progress on your device stays until you delete the app. Analytics data is kept for up to 14 months. You can contact us at any time to ask about, correct or delete data related to the app; we will never ask for your password or payment details.</p>
